@@ -1,0 +1,15 @@
+{
+  "name": "hotel-booking-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready hotel booking website, reservation API, and admin dashboard.",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "seed": "node server/seed.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
