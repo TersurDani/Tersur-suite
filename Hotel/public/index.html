@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tersur</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">Tersur</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#booking">Booking</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Boutique city stays</p>
+          <h1>Tersur</h1>
+          <p>Design-led rooms, attentive service, and a reservation system that stays current the moment management updates a room.</p>
+          <a class="button primary" href="#booking">Reserve a stay</a>
+        </div>
+      </section>
+
+      <section id="rooms" class="section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Live room catalog</p>
+            <h2>Rooms and suites</h2>
+          </div>
+          <span id="syncStatus" class="sync-pill">Synced</span>
+        </div>
+        <div id="roomGrid" class="room-grid"></div>
+      </section>
+
+      <section id="booking" class="section booking-section">
+        <div>
+          <p class="eyebrow">Reservations</p>
+          <h2>Book your stay</h2>
+          <p class="muted">Your location is requested only with permission and stored with the booking so the hotel can better understand inquiry demand.</p>
+        </div>
+        <form id="bookingForm" class="panel form-grid">
+          <label>Full name<input name="fullName" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Phone<input name="phone" autocomplete="tel" required></label>
+          <label>Check-in<input name="checkIn" type="date" required></label>
+          <label>Check-out<input name="checkOut" type="date" required></label>
+          <label>Guests<input name="guests" type="number" min="1" max="8" value="2" required></label>
+          <label class="wide">Room type<select name="roomType" id="roomSelect" required></select></label>
+          <label class="wide">Special requests<textarea name="specialRequests" rows="4"></textarea></label>
+          <button class="button primary wide" type="submit">Submit reservation</button>
+          <p id="bookingMessage" class="form-message wide" role="status"></p>
+        </form>
+      </section>
+
+      <section id="about" class="section split">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Quiet hospitality, operated with modern systems.</h2>
+        </div>
+        <p class="muted">Tersur combines polished guest experiences with an admin workflow built for real operations: live booking updates, editable inventory, secure access, exports, and email notifications.</p>
+      </section>
+
+      <section id="contact" class="section contact-band">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>reservations@tersur-hotel.test</h2>
+          <p>14 Meridian Avenue, City Center</p>
+        </div>
+        <a class="button secondary" href="mailto:reservations@tersur-hotel.test">Email reservations</a>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

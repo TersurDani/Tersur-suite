@@ -1,0 +1,121 @@
+{
+  "rooms": [
+    {
+      "id": "classic-king",
+      "name": "Classic King",
+      "type": "King Room",
+      "price": 185,
+      "currency": "USD",
+      "sleeps": 2,
+      "size": "32 sqm",
+      "inventory": 8,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80",
+      "highlights": [
+        "King bed",
+        "Rain shower",
+        "Workspace"
+      ],
+      "description": "Warm woods, tailored linens, and quiet city views for refined short stays.",
+      "updatedAt": "2026-06-07T22:42:32.837Z"
+    },
+    {
+      "id": "garden-suite",
+      "name": "Garden Suite",
+      "type": "Suite",
+      "price": 290,
+      "currency": "USD",
+      "sleeps": 3,
+      "size": "54 sqm",
+      "inventory": 4,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80",
+      "highlights": [
+        "Private terrace",
+        "Lounge area",
+        "Breakfast included"
+      ],
+      "description": "A serene suite with a terrace facing the courtyard garden.",
+      "updatedAt": "2026-06-07T22:42:06.989Z"
+    },
+    {
+      "id": "skyline-deluxe",
+      "name": "Skyline Deluxe",
+      "type": "Deluxe Room",
+      "price": 240,
+      "currency": "USD",
+      "sleeps": 2,
+      "size": "41 sqm",
+      "inventory": 6,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80",
+      "highlights": [
+        "Top floors",
+        "Soaking tub",
+        "Evening turndown"
+      ],
+      "description": "Designed for celebrations and business travel with panoramic skyline views.",
+      "updatedAt": "2026-06-07T22:42:06.989Z"
+    },
+    {
+      "id": "family-residence",
+      "name": "Family Residence",
+      "type": "Residence",
+      "price": 360,
+      "currency": "USD",
+      "sleeps": 5,
+      "size": "72 sqm",
+      "inventory": 3,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80",
+      "highlights": [
+        "Two bedrooms",
+        "Kitchenette",
+        "Dining nook"
+      ],
+      "description": "Apartment-style comfort with hotel service for families and longer stays.",
+      "updatedAt": "2026-06-07T22:42:06.989Z"
+    },
+    {
+      "id": "tersur-executive-suite",
+      "name": "Tersur Executive Suite",
+      "type": "Executive Suite",
+      "price": 320,
+      "currency": "USD",
+      "sleeps": 3,
+      "size": "58 sqm",
+      "inventory": 2,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1200&q=80",
+      "description": "A spacious suite with a private lounge, premium linens, and a calm work area for longer stays.",
+      "highlights": [
+        "Private lounge",
+        "Premium linens",
+        "Work area"
+      ],
+      "updatedAt": "2026-06-07T22:57:18.839Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "36222743-079c-46be-937e-b3eb2e591979",
+      "status": "confirmed",
+      "createdAt": "2026-06-07T22:51:19.052Z",
+      "fullName": "Orga Tersur",
+      "email": "tersur.orga@outlook.com",
+      "phone": "09151923784",
+      "checkIn": "2026-06-12",
+      "checkOut": "2026-06-13",
+      "guests": 1,
+      "roomType": "classic-king",
+      "specialRequests": "none",
+      "location": {
+        "latitude": 4.7731,
+        "longitude": 7.0085,
+        "accuracy": 200000,
+        "capturedAt": "2026-06-07T22:49:14.223Z"
+      },
+      "updatedAt": "2026-06-07T22:51:44.303Z"
+    }
+  ]
+}
