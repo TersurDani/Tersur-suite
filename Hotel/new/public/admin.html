@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tersur Admin</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body class="admin-body">
+    <main class="admin-shell">
+      <section id="loginView" class="login-card">
+        <p class="eyebrow">Secure admin</p>
+        <h1>Tersur</h1>
+        <form id="loginForm" class="stack">
+          <label>Email<input name="email" type="email" value="admin@tersur-hotel.test" required></label>
+          <label>Password<input name="password" type="password" value="change-this-password" required></label>
+          <button class="button primary" type="submit">Sign in</button>
+          <p id="loginMessage" class="form-message"></p>
+        </form>
+      </section>
+
+      <section id="adminView" class="admin-view hidden">
+        <aside class="sidebar">
+          <a class="brand" href="/">Tersur</a>
+          <button class="tab active" data-tab="bookings">Bookings</button>
+          <button class="tab" data-tab="rooms">Rooms</button>
+          <button id="logoutButton" class="button secondary">Sign out</button>
+        </aside>
+
+        <section class="workspace">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Operations</p>
+              <h1>Admin dashboard</h1>
+            </div>
+            <span id="adminSyncStatus" class="sync-pill">Live</span>
+          </div>
+
+          <section id="bookingsTab" class="admin-tab">
+            <div class="filters panel">
+              <label>From<input id="filterFrom" type="date"></label>
+              <label>To<input id="filterTo" type="date"></label>
+              <label>Room<select id="filterRoom"><option value="">All rooms</option></select></label>
+              <label>Status<select id="filterStatus"><option value="">All statuses</option><option>pending</option><option>confirmed</option><option>cancelled</option></select></label>
+              <button id="applyFilters" class="button secondary">Apply</button>
+              <a id="csvExport" class="button secondary" href="/api/admin/export.csv">CSV</a>
+              <a id="pdfExport" class="button secondary" href="/api/admin/export.pdf">PDF</a>
+            </div>
+            <div id="bookingList" class="booking-list"></div>
+          </section>
+
+          <section id="roomsTab" class="admin-tab hidden">
+            <div class="section-head compact">
+              <div>
+              <h2>Editable room catalog</h2>
+              <p class="muted">Add rooms or change room names, prices, pictures, and availability. Published changes update the public website immediately.</p>
+            </div>
+            <button id="showAddRoom" class="button primary">Add room</button>
+          </div>
+            <form id="addRoomForm" class="panel room-form add-room-form hidden">
+              <label>Name<input name="name" placeholder="Executive Suite" required></label>
+              <label>Type<input name="type" placeholder="Suite" required></label>
+              <label>Price<input name="price" type="number" min="1" value="220" required></label>
+              <label>Sleeps<input name="sleeps" type="number" min="1" max="12" value="2" required></label>
+              <label>Size<input name="size" placeholder="45 sqm" required></label>
+              <label>Inventory<input name="inventory" type="number" min="0" max="100" value="1" required></label>
+              <label>Currency<input name="currency" value="USD" required></label>
+              <label>Available<select name="available"><option value="true">Yes</option><option value="false">No</option></select></label>
+              <label class="wide">Picture URL<input name="image" placeholder="https://..." required></label>
+              <label class="wide">Upload picture<input id="addRoomImageFile" type="file" accept="image/*"></label>
+              <label class="description">Description<textarea name="description" rows="4" placeholder="Describe the room experience..." required></textarea></label>
+              <label>Highlights<textarea name="highlights" rows="4" placeholder="King bed, Balcony, Workspace"></textarea></label>
+              <div class="actions"><button class="button primary" type="submit">Publish room</button><span id="addRoomMessage" class="form-message"></span></div>
+            </form>
+            <div id="roomEditor" class="room-editor"></div>
+          </section>
+        </section>
+      </section>
+    </main>
+    <script src="/admin.js" type="module"></script>
+  </body>
+</html>

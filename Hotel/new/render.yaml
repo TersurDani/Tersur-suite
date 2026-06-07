@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: tersur-suite
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: BASE_URL
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: HOTEL_EMAIL
+        sync: false
+      - key: FROM_EMAIL
+        sync: false
+      - key: SENDGRID_API_KEY
+        sync: false
